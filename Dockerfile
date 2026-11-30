@@ -2,7 +2,7 @@ FROM buildpack-deps:trixie AS os
 
 FROM os AS node
 
-ENV NODE_VERSION=22.23.4
+ENV NODE_VERSION=22.23.5
 ENV NPM_VERSION=11
 
 RUN groupadd --gid 1000 node \
