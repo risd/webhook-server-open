@@ -6,7 +6,7 @@ REPO_NAME=risd-webhook-docker-repo
 
 DOCKER_PROJECT=risd-webook-server
 # update with package.json, this flows into gen-startup-script
-DOCKER_VERSION=v4-0-1
+DOCKER_VERSION=v4-0-2
 
 ENV_PROD=.env.rackspace.prod-v3-0-9
 ENV_STAGE=.env.risd.stage-v3-0-9
