@@ -13,9 +13,9 @@ ENV_STAGE=.env.risd.stage-v3-0-9
 
 # change ALL 3 per deployment
 # ENV_NAME : prod | stage, BRANCH, ENV=../$(ENV_STAGE | ENV_PROD)
-ENV_NAME=stage
-BRANCH=develop
-ENV=../$(ENV_STAGE)
+ENV_NAME=prod
+BRANCH=master
+ENV=../$(ENV_PROD)
 
 # stable
 # DOCKER_NAME should match the startup-script CONTAINER_IMAGE
